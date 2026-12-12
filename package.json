@@ -43,7 +43,7 @@
     "test": "node --test",
     "audit:runtime": "npm audit --omit=dev"
   },
-  "peerDependencies": { "svelte": "^5.59.1" },
+  "peerDependencies": { "svelte": "^5.0.0" },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "svelte": "^5.59.1",
